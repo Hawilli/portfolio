@@ -1,0 +1,44 @@
+[
+  {
+    "titel": "Mijn website",
+    "samenvatting": "Een responsieve portfolio die ik stap voor stap met HTML en Tailwind opbouw.",
+    "afbeelding": "images/website-code.webp",
+    "alt": "Programmacode op een scherm",
+    "link": "project-mijn-portfolio.html"
+  },
+  {
+    "titel": "Webwiz",
+    "samenvatting": "Ontwerp voor een netwerk en gestructureerde bekabeling in een kantoor.",
+    "afbeelding": "images/webwiz-bekabeling.webp",
+    "alt": "Netwerkplan voor het kantoor van Webwiz met werkplekken en netwerkapparatuur",
+    "link": "webwiz.html"
+  },
+  {
+    "titel": "Binnenkort beschikbaar",
+    "samenvatting": "De nieuwste projecten komen weldra online.",
+    "afbeelding": "images/project-binnenkort.webp",
+    "alt": "Illustratie van een map met een verbodsteken voor een project dat later beschikbaar komt",
+    "link": "project-03.html"
+  },
+  {
+    "titel": "Binnenkort beschikbaar",
+    "samenvatting": "De nieuwste projecten komen weldra online.",
+    "afbeelding": "images/project-binnenkort.webp",
+    "alt": "Illustratie van een map met een verbodsteken voor een project dat later beschikbaar komt",
+    "link": "project-04.html"
+  },
+  {
+    "titel": "Binnenkort beschikbaar",
+    "samenvatting": "De nieuwste projecten komen weldra online.",
+    "afbeelding": "images/project-binnenkort.webp",
+    "alt": "Illustratie van een map met een verbodsteken voor een project dat later beschikbaar komt",
+    "link": "project-05.html"
+  },
+  {
+    "titel": "Binnenkort beschikbaar",
+    "samenvatting": "De nieuwste projecten komen weldra online.",
+    "afbeelding": "images/project-binnenkort.webp",
+    "alt": "Illustratie van een map met een verbodsteken voor een project dat later beschikbaar komt",
+    "link": "project-06.html"
+  }
+]

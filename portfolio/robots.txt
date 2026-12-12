@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://ziggy-wilmsdewaegenaere.netlify.app/sitemap.xml
+
